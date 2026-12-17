@@ -2,26 +2,26 @@
 
 ## My Name
 
-Write your name.
-
+lahari
 ## What I Learned in Foundation Month
 
-Write at least three things you learned.
+i learned the basic programming concepts. i also improved my confidence, teamwork, and problem-solving
 
 ## Why I Selected Python
 
-Write your reason in your own words.
+its easy to learn , beginner-friendly and useful in real-world applications
 
 ## My Career Goal
 
 Write the role you want to achieve.
-
+my career goal is to become a skilled python full stack developer
 ## What I Understood Today
 
-Complete these sentences:
+i understood how to write program in python
 
-Programming means:
+Programming means:giving a set of instructions to a computer to perform a specific task
 
-Python is:
+Python is:high level languagew
 
 In this track, I will learn:
+i will learn python full stack
